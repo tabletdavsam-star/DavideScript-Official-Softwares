@@ -221,6 +221,7 @@ se (esiste_file(FILE_PIN) == falso) {
 }
 
 se (esiste_file(FILE_PIN)) {
-    sblocca()
-    menu()
+    se (sblocca()) {
+        menu()
+    }
 }
