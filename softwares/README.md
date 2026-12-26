@@ -4,7 +4,7 @@ In questa cartella sono raccolti i software ufficiali dell'ecosistema DavideScri
 
 ## Password Manager
 
-Gestore di credenziali da terminale, scritto in DavideScript 3.0.0, con PIN principale e cifrario di Cesare a scopo didattico.
+Gestore di credenziali da terminale, scritto in DavideScript 3.0.0, con accesso tramite PIN principale.
 
 - [Cartella Password Manager](Password-Manager/)
 - [Codice sorgente](Password-Manager/main.ScriptD)
