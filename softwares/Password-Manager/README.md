@@ -18,10 +18,6 @@ Con DavideScript 3.0.0 installato:
 DavideScript main.ScriptD
 ```
 
-## Avvertenza
-
-Questo progetto è dimostrativo e non deve essere utilizzato per conservare password reali o credenziali importanti. Non offre garanzie di sicurezza adeguate a proteggere dati sensibili.
-
 ## Autore
 
 Software ufficiale realizzato dal creatore di DavideScript.
