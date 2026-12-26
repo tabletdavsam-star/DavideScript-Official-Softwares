@@ -4,22 +4,11 @@ Password Manager ufficiale dell'ecosistema DavideScript, scritto in **DavideScri
 
 ## Funzionalità
 
-- Configurazione iniziale con PIN principale e conferma.
-- Generazione automatica di una chiave numerica per il cifrario di Cesare.
-- Accesso tramite PIN.
-- Salvataggio delle credenziali in `passwords.dat`.
-- Cifratura e decifratura dei record con il cifrario di Cesare.
-- Visualizzazione delle credenziali salvate.
+- Configurazione e accesso tramite PIN principale.
+- Archivio locale delle credenziali.
+- Protezione dei dati salvati.
+- Visualizzazione delle credenziali archiviate.
 - Generatore di password casuali.
-
-## File creati
-
-| File | Contenuto |
-|---|---|
-| `master_pin.txt` | PIN principale (prima riga) e chiave Cesare (seconda riga) |
-| `passwords.dat` | Archivio dei record trasformati con il cifrario di Cesare |
-
-I file vengono creati nella directory di lavoro da cui viene eseguito lo script.
 
 ## Esecuzione
 
@@ -29,9 +18,9 @@ Con DavideScript 3.0.0 installato:
 DavideScript main.ScriptD
 ```
 
-## Avviso di sicurezza
+## Avvertenza
 
-**Il cifrario di Cesare non offre sicurezza reale.** Ha pochissime chiavi possibili ed è facilmente decifrabile. Inoltre, il PIN e la chiave vengono conservati in chiaro in `master_pin.txt`. Questo progetto è dimostrativo e didattico: non inserire password reali o credenziali importanti.
+Questo progetto è dimostrativo e non deve essere utilizzato per conservare password reali o credenziali importanti. Non offre garanzie di sicurezza adeguate a proteggere dati sensibili.
 
 ## Autore
 
